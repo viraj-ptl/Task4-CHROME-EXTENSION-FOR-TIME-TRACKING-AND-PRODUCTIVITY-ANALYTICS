@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>FocusTrack Dashboard</title>
+
+    <link rel="stylesheet"
+    href="dashboard.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h1>⚡ FocusTrack</h1>
+
+        <ul>
+
+            <li class="active">
+                Dashboard
+            </li>
+
+            <li>
+                Analytics
+            </li>
+
+            <li>
+                Productivity
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="main">
+
+        <h2>
+            Productivity Overview
+        </h2>
+
+        <div class="cards">
+
+            <div class="card productive">
+
+                <h3>✅ Productive</h3>
+
+                <p id="productive">
+                    0 mins
+                </p>
+
+            </div>
+
+            <div class="card unproductive">
+
+                <h3>❌ Unproductive</h3>
+
+                <p id="unproductive">
+                    0 mins
+                </p>
+
+            </div>
+
+            <div class="card neutral">
+
+                <h3>🌐 Total Sites</h3>
+
+                <p id="sites">
+                    0
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="chart-box">
+
+            <canvas id="myChart"></canvas>
+
+        </div>
+
+        <div class="table-box">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Website</th>
+
+                        <th>Time</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="tableData"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>
